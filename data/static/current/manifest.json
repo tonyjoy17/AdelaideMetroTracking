@@ -1,12 +1,12 @@
 {
-  "version": "1727",
-  "generatedAt": "2026-12-04T22:07:31.518Z",
+  "version": "1729",
+  "generatedAt": "2026-12-11T07:14:40.559Z",
   "counts": {
     "routes": 688,
-    "trips": 30151,
-    "stops": 9118,
-    "stopTimesTrips": 30151,
-    "shapes": 1743,
+    "trips": 30148,
+    "stops": 9116,
+    "stopTimesTrips": 30148,
+    "shapes": 1766,
     "shapeShards": 32
   }
 }
